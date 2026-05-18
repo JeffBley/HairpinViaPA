@@ -1,4 +1,4 @@
-# New-EntraPrivateAccessApp.ps1
+# Configure Private Access to hairpin Internet Traffic
 
 Adds a curated set of IPv4 CIDR ranges as application segments to an
 **existing** Microsoft Entra **Private Access** (Global Secure Access)
